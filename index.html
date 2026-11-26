@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JACK | Panadería &amp; Repostería Fina — Tradición que se disfruta</title>
+  <meta name="description" content="JACK: panadería y repostería fina artesanal en Costa Rica. Queques, pies, alfajores, catering y mesas de postres. Hacé tu pedido online.">
+  <link rel="icon" href="favicon.jpeg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="topbar">
+    <p>📦 Pedí antes de las 7pm para entrega al día siguiente · 🛍️ Pedidos online · Entrega a domicilio</p>
+    <p class="topbar-zone">Costa Rica · Área Metropolitana</p>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="JACK, ir al inicio">
+        <img src="Logo_Principal.png" alt="JACK, panadería y repostería fina">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#destacados">Lo más pedido</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Sobre JACK</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="cart-button" id="cartButton" aria-label="Ver pedido">
+        <span class="cart-icon">🛍️</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Panadería &amp; Repostería Fina · Costa Rica</p>
+          <h1>Hecho a mano,<br><em>fresco todos los días</em></h1>
+          <p class="hero-text">Queques, pies, alfajores y repostería de especialidad. Cada pieza se hornea el mismo día que se entrega, se empaca con cuidado y llega lista para regalar.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pedido">Hacer un pedido</a>
+            <a class="btn btn-outline" href="#servicios">Ver servicios</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img class="hero-art" src="chef-jorge2.jpeg" alt="Chef Jorge preparando repostería fina JACK">
+          <div class="hero-stamp">Desde el horno<br><strong>a tu mesa</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Por qué elegir JACK">
+      <div class="container benefits-grid">
+        <div class="benefit"><span class="benefit-icon">★</span><div><strong>Excelente</strong><small>Reseñas verificadas</small></div></div>
+        <div class="benefit"><span class="benefit-icon">🚚</span><div><strong>Entrega al día siguiente</strong><small>Pedí antes de las 7pm</small></div></div>
+        <div class="benefit"><span class="benefit-icon">🤍</span><div><strong>Hecho a mano</strong><small>Cada pieza, con tiempo y cariño</small></div></div>
+        <div class="benefit"><span class="benefit-icon">🎁</span><div><strong>Empacado para regalar</strong><small>Caja JACK, lista para entregar</small></div></div>
+      </div>
+    </section>
+
+    <section class="section about" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="Banner.png" alt="Banner de JACK, panadería y repostería fina">
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">Nuestra historia</p>
+          <h2>Repostería artesanal,<br><em>hecha con tiempo</em></h2>
+          <p>En JACK creemos que lo bueno no se apura. Elegimos ingredientes de calidad, respetamos las recetas clásicas y cuidamos cada detalle, desde el horneado hasta la caja en la que viaja tu pedido.</p>
+          <p>Sin atajos, sin prisa. Solo productos frescos que acompañan lo cotidiano y celebran lo importante.</p>
+          <blockquote>“Tradición que se disfruta.”<cite>— Familia JACK</cite></blockquote>
+          <a class="text-link" href="#contacto">Conocé más sobre JACK →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories" id="catalogo">
+      <div class="container">
+        <p class="eyebrow">Explorá el catálogo</p>
+        <h2>Lo que <em>horneamos</em></h2>
+        <p class="section-lead">Elegí una categoría para ver los productos disponibles.</p>
+        <div class="filter-row" id="filterRow" role="group" aria-label="Filtrar productos">
+          <button class="filter-chip is-active" data-filter="todo">Todo</button>
+          <button class="filter-chip" data-filter="queques">Queques</button>
+          <button class="filter-chip" data-filter="pies">Pies y tartas</button>
+          <button class="filter-chip" data-filter="alfajores">Alfajores</button>
+          <button class="filter-chip" data-filter="rollos">Rollos de canela</button>
+          <button class="filter-chip" data-filter="postres">Mini postres</button>
+          <button class="filter-chip" data-filter="galletas">Galletas</button>
+        </div>
+        <div class="category-grid" id="categoryGrid">
+          <button class="category-card" data-filter="queques"><img class="category-art" src="productos/queques.jpg" alt="Queques JACK"><strong>Queques</strong><small>Ver productos →</small></button>
+          <button class="category-card" data-filter="pies"><img class="category-art" src="productos/pie.jpg" alt="Pies y tartas JACK"><strong>Pies y tartas</strong><small>Ver productos →</small></button>
+          <button class="category-card" data-filter="alfajores"><img class="category-art" src="productos/alfajores.jpg" alt="Alfajores JACK"><strong>Alfajores</strong><small>Ver productos →</small></button>
+          <button class="category-card" data-filter="rollos"><img class="category-art" src="productos/roll-canela.jpg" alt="Rollos de canela JACK"><strong>Rollos de canela</strong><small>Ver productos →</small></button>
+          <button class="category-card" data-filter="postres"><img class="category-art" src="productos/postresitos.jpg" alt="Mini postres JACK"><strong>Mini postres</strong><small>Ver productos →</small></button>
+          <button class="category-card" data-filter="galletas"><img class="category-art" src="productos/galletas.jpg" alt="Galletas JACK"><strong>Galletas</strong><small>Ver productos →</small></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section featured" id="destacados">
+      <div class="container">
+        <p class="eyebrow">Destacados</p>
+        <h2>Lo más pedido <em>esta semana</em></h2>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="queques" data-name="Queque Essential de Chocolate" data-price="24900">
+            <div class="product-art art-a"><span>J</span></div>
+            <div class="product-info">
+              <h3>Queque Essential de Chocolate</h3>
+              <p class="price">₡24.900</p>
+              <button class="btn btn-small add-button" type="button">Agregar al pedido</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="pies" data-name="Pie de Calabaza" data-price="22900">
+            <div class="product-art art-b"><span>J</span></div>
+            <div class="product-info">
+              <h3>Pie de Calabaza</h3>
+              <p class="price">₡22.900</p>
+              <button class="btn btn-small add-button" type="button">Agregar al pedido</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="postres" data-name="Mini Cakes JACK (4 unidades)" data-price="19900">
+            <div class="product-art art-c"><span>J</span></div>
+            <div class="product-info">
+              <h3>Mini Cakes JACK (4 unidades)</h3>
+              <p class="price">₡19.900</p>
+              <button class="btn btn-small add-button" type="button">Agregar al pedido</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="queques" data-name="Queque de Coco y Limón" data-price="25900">
+            <div class="product-art art-d"><span>J</span></div>
+            <div class="product-info">
+              <h3>Queque de Coco y Limón</h3>
+              <p class="price">₡25.900</p>
+              <button class="btn btn-small add-button" type="button">Agregar al pedido</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="rollos" data-name="Rollos de Canela" data-price="12500">
+            <div class="product-art art-e"><span>J</span></div>
+            <div class="product-info">
+              <h3>Rollos de Canela</h3>
+              <p class="price">₡12.500</p>
+              <button class="btn btn-small add-button" type="button">Agregar al pedido</button>
+            </div>
+          </article>
+          <article class="product-card" data-category="alfajores" data-name="Alfajores surtidos" data-price="9900">
+            <div class="product-art art-f"><span>J</span></div>
+            <div class="product-info">
+              <h3>Alfajores surtidos</h3>
+              <p class="price">₡9.900</p>
+              <button class="btn btn-small add-button" type="button">Agregar al pedido</button>
+            </div>
+          </article>
+        </div>
+        <div class="center-action"><a class="btn btn-outline" href="#pedido">Pedir ahora</a></div>
+      </div>
+    </section>
+
+    <section class="section steps" id="como-funciona">
+      <div class="container">
+        <p class="eyebrow">Así funciona</p>
+        <h2>De tu pedido <em>a tu casa</em></h2>
+        <div class="steps-grid">
+          <div class="step"><span>1</span><h3>Elegís</h3><p>Navegá el catálogo y agregá al pedido lo que más te guste.</p></div>
+          <div class="step"><span>2</span><h3>Dejás tus datos</h3><p>Nombre, correo y WhatsApp para que te confirmemos el pedido.</p></div>
+          <div class="step"><span>3</span><h3>Confirmamos</h3><p>Te escribimos por WhatsApp con disponibilidad, fecha y forma de pago.</p></div>
+          <div class="step"><span>4</span><h3>Recibís</h3><p>Entrega a domicilio o recogida. Fresco como recién horneado.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="servicios">
+      <div class="container">
+        <p class="eyebrow">Para empresas y eventos</p>
+        <h2>Mucho más que <em>un pastel</em></h2>
+        <p class="section-lead">JACK también hornea para reuniones, oficinas y celebraciones. Todo se cotiza según cantidad de personas, menú y fecha.</p>
+        <div class="subheading">Catering JACK</div>
+        <div class="service-grid">
+          <article class="service-card"><h3>JACK Coffee Break</h3><p>Dos bocadillos por persona y bebida. Ideal para capacitaciones y reuniones ejecutivas.</p></article>
+          <article class="service-card"><h3>JACK Desayuno</h3><p>Opción salada, opción dulce y bebida. Para equipos que empiezan el día juntos.</p></article>
+          <article class="service-card"><h3>JACK Reunión</h3><p>Bandeja mixta dulce y salada con bebidas, lista para compartir.</p></article>
+          <article class="service-card"><h3>JACK Celebración</h3><p>Queque principal, mini postres y bocadillos para cumpleaños y aniversarios.</p></article>
+          <article class="service-card"><h3>JACK Evento completo</h3><p>Menú acordado, montaje y servicio según la necesidad del evento.</p></article>
+        </div>
+        <div class="subheading">Experiencias y productos especiales</div>
+        <div class="service-grid ideas">
+          <article class="service-card idea"><span class="tag">Nueva idea</span><h3>Mesa de postres decorada</h3><p>Alturas, cajas y detalles comestibles para bodas, baby showers y cumpleaños. Se cotiza por persona o por evento.</p></article>
+          <article class="service-card idea"><span class="tag">Nueva idea</span><h3>Taller privado con Lester</h3><p>Dos horas, grupo pequeño, cada persona se lleva lo que preparó. Perfecto como regalo o actividad de equipo.</p></article>
+          <article class="service-card idea"><span class="tag">Nueva idea</span><h3>Galletas con foto o logo</h3><p>Impresión comestible para empresas, cumpleaños y eventos. Se venden por caja y se entregan empacadas.</p></article>
+          <article class="service-card idea"><span class="tag">Nueva idea</span><h3>Caja mensual JACK en casa</h3><p>Cuatro entregas al mes con pan, galletas y un postre de temporada. Ingreso recurrente para tu hogar u oficina.</p></article>
+          <article class="service-card"><h3>JACK Empresas</h3><p>Planes semanales, quincenales y mensuales de desayunos y meriendas para oficinas, docentes y call centers.</p></article>
+          <article class="service-card"><h3>JACK Temporada</h3><p>Colecciones para San Valentín, Semana Santa, Día de la Madre, Independencia, Halloween y Navidad.</p></article>
+        </div>
+        <div class="center-action"><a class="btn btn-primary" href="#pedido">Solicitar cotización</a></div>
+      </div>
+    </section>
+
+    <section class="section order" id="pedido">
+      <div class="container order-grid">
+        <div class="order-copy">
+          <p class="eyebrow">Hacé tu pedido</p>
+          <h2>Contanos qué <em>se te antoja</em></h2>
+          <p>Dejá tus datos y te contactamos por WhatsApp para confirmar producto, fecha de entrega, zona y forma de pago. Sin compromiso.</p>
+          <ul class="order-points">
+            <li>Respuesta el mismo día</li>
+            <li>Entrega a domicilio en el Área Metropolitana</li>
+            <li>Pago por SINPE Móvil o efectivo</li>
+            <li>Pedidos personalizados con anticipación</li>
+          </ul>
+        </div>
+        <form class="order-form" id="orderForm" novalidate>
+          <h3>Tu solicitud</h3>
+          <div class="cart-summary" id="cartSummary">Todavía no agregaste productos. También podés escribir tu pedido en el mensaje.</div>
+          <input type="hidden" id="cartData" name="cartData">
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+            <small class="error" id="errorNombre"></small>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+              <small class="error" id="errorCorreo"></small>
+            </div>
+            <div class="field">
+              <label for="whatsapp">WhatsApp</label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="8888 8888" required>
+              <small class="error" id="errorWhatsapp"></small>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="interes">¿Qué te interesa?</label>
+              <select id="interes" name="interes">
+                <option value="Productos del catálogo">Productos del catálogo</option>
+                <option value="Catering para evento">Catering para evento</option>
+                <option value="Mesa de postres">Mesa de postres</option>
+                <option value="Taller privado">Taller privado</option>
+                <option value="Galletas personalizadas">Galletas personalizadas</option>
+                <option value="Caja mensual">Caja mensual</option>
+                <option value="Otro pedido">Otro pedido</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fecha">Fecha deseada</label>
+              <input type="date" id="fecha" name="fecha">
+            </div>
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Contanos el producto, la cantidad y los detalles..."></textarea>
+          </div>
+          <label class="checkbox"><input type="checkbox" id="acepto" required> Acepto que JACK use mis datos para contactarme sobre mi pedido.</label>
+          <small class="error" id="errorAcepto"></small>
+          <button class="btn btn-primary btn-block" type="submit">Confirmar pedido</button>
+          <p class="form-note">Al confirmar se registra tu pedido, se envía por correo y se abre WhatsApp para verificarlo. Después pagás por SINPE Móvil al 6230 8391.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <p class="eyebrow">Lo que dicen</p>
+        <h2>Clientes <em>felices</em></h2>
+        <p class="section-lead">Excelente ★★★★★ · basado en reseñas verificadas</p>
+        <div class="testimonial-grid">
+          <blockquote><span>★★★★★</span><p>El sabor superó todas mis expectativas. La caja venía hermosa y a tiempo. Volvería a pedir sin pensarlo.</p><cite>María Solís<small>Cliente</small></cite></blockquote>
+          <blockquote><span>★★★★★</span><p>Pedí un queque para un cumpleaños y todos quedaron encantados. Se nota el cuidado en cada detalle.</p><cite>Andrés Vargas<small>Cliente</small></cite></blockquote>
+          <blockquote><span>★★★★★</span><p>La mesa de postres para nuestra boda fue increíble. Fresca, bonita y puntual. Gracias, JACK.</p><cite>Laura Méndez<small>Cliente</small></cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">100% online</p>
+          <h2>Pedí desde tu casa,<br><em>recibí en tu casa</em></h2>
+          <p>Entregamos en San José, Cartago, Alajuela y Heredia. Pedí antes de las 7pm para entrega al día siguiente.</p>
+          <a class="btn btn-primary" href="#pedido">Ver catálogo</a>
+        </div>
+        <div class="newsletter-box">
+          <h3>Novedades JACK</h3>
+          <p>Enterate primero de nuestras creaciones, colecciones de temporada y promociones.</p>
+          <form id="newsletterForm" novalidate>
+            <label class="sr-only" for="newsletterEmail">Correo electrónico</label>
+            <input type="email" id="newsletterEmail" placeholder="Tu correo electrónico" required>
+            <button class="btn btn-primary" type="submit">Suscribirme</button>
+          </form>
+          <small class="error" id="errorNewsletter"></small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="Logo_Principal.png" alt="JACK">
+        <p>Panadería &amp; Repostería Fina<br><em>Tradición que se disfruta.</em></p>
+      </div>
+      <div>
+        <h4>Pedidos</h4>
+        <ul>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#destacados">Lo más pedido</a></li>
+          <li><a href="#pedido">Hacer un pedido</a></li>
+          <li><a href="#servicios">Cotizaciones</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Información</h4>
+        <ul>
+          <li><a href="#como-funciona">Cómo comprar</a></li>
+          <li><a href="#nosotros">Sobre JACK</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#politicas">Políticas</a></li>
+        </ul>
+      </div>
+      <div id="politicas">
+        <h4>Políticas</h4>
+        <p><strong>Entregas:</strong> Área Metropolitana. Pedí antes de las 7pm para entrega al día siguiente.</p>
+        <p><strong>Cambios:</strong> los pedidos personalizados no se cambian una vez confirmados.</p>
+        <p><strong>Privacidad:</strong> usamos tu nombre, correo y WhatsApp solo para responder tu solicitud.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom"><p>© <span id="year"></span> JACK · Panadería &amp; Repostería Fina · Hecho en Costa Rica</p></div>
+  </footer>
+
+  <div class="modal" id="confirmModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close aria-label="Cerrar">×</button>
+      <p class="eyebrow">Pedido registrado</p>
+      <h3 id="modalTitle">¡Gracias por tu pedido!</h3>
+      <p class="modal-code">Código: <strong id="modalCodigo"></strong></p>
+      <div class="modal-summary" id="modalResumen"></div>
+      <ol class="modal-steps">
+        <li>Revisá el resumen de tu pedido.</li>
+        <li>Te escribimos al <strong id="modalTelefono"></strong> para verificarlo.</li>
+        <li>Pagás por SINPE Móvil al <strong>6230 8391</strong> y lo enviamos.</li>
+      </ol>
+      <div class="modal-actions">
+        <a class="btn btn-primary" id="modalWhatsapp" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a>
+        <a class="btn btn-outline" id="modalMail" href="#">Enviar correo</a>
+        <a class="btn btn-outline" href="tel:+50662308391">Llamar</a>
+      </div>
+      <p class="modal-note" id="modalCorreo"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
